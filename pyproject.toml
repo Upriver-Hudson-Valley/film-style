@@ -56,15 +56,6 @@ shots = [
     "tf-keras>=2.16,<2.19",
     "protobuf>=4.21,<5",
 ]
-shots = [
-    "mediapipe>=0.10,<0.10.21",
-    "opencv-python>=4.8",
-    "numpy>=1.24",
-    "deepface>=0.0.93",
-    "tensorflow>=2.16,<2.19",
-    "tf-keras>=2.16,<2.19",
-    "protobuf>=4.21,<5",
-]
 dev = [
     "pytest>=7.0",
 ]
